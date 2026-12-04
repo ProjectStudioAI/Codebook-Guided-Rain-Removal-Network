@@ -1,6 +1,4 @@
-# Adapt or Perish: Adaptive Sparse Transformer with Attentive Feature Refinement for Image Restoration (CVPR 2024)
-
-[Shihao Zhou](https://joshyzhou.github.io/), [Duosheng Chen](https://github.com/Calvin11311), [Jinshan Pan](https://jspan.github.io/), [Jinglei Shi](https://jingleishi.github.io/), and [Jufeng Yang](https://cv.nankai.edu.cn/)
+# CodeBook Guided Rain Removal Network
 
 
 #### News
@@ -22,16 +20,6 @@ pip install -r requirements.txt
 To train AST on SPAD, you can run:
 ```sh
 sh script/train_derain.sh
-```
-### Dehaze
-To train AST on Densehaze, you can run:
-```sh
-sh script/train_dehaze.sh
-```
-### Raindrop
-To train AST on AGAN, you can run:
-```sh
-sh script/train_raindrop.sh
 ```
 
 
